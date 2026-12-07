@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amogha Medicals | Pharmacy in Shivaji Nagar, Davangere</title>
+  <meta name="description" content="Amogha Medicals is a neighbourhood medical shop on Budihal Road, Shivaji Nagar, Davangere. Find prescription medicines, wellness essentials and nearby home delivery.">
+  <meta name="theme-color" content="#F7F5F0">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Amogha Medicals | Pharmacy in Shivaji Nagar, Davangere">
+  <meta property="og:description" content="Your neighbourhood pharmacy on Budihal Road, Shivaji Nagar, Davangere.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%230F4C3A'/%3E%3Cpath d='M20 12h8v8h8v8h-8v8h-8v-8h-8v-8h8z' fill='none' stroke='%23F7F5F0' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
+  <script type="application/ld+json" id="pharmacy-schema">
+  {
+    "@context": "https://schema.org",
+    "@type": "Pharmacy",
+    "name": "Amogha Medicals",
+    "description": "Neighbourhood medical shop in Shivaji Nagar, Davangere.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Budihal Road, Shivaji Nagar",
+      "addressLocality": "Davangere",
+      "addressRegion": "Karnataka",
+      "postalCode": "577001",
+      "addressCountry": "IN"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Amogha+Medicals%2C+Budihal+Road%2C+Shivaji+Nagar%2C+Davangere%2C+Karnataka+577001"
+  }
+  </script>
+  <style>
+    :root {
+      --paper: #F7F5F0;
+      --green: #0F4C3A;
+      --ink: #14201B;
+      --sage: #DCE8E1;
+      --saffron: #E8A33D;
+      --white: #FFFEFA;
+      --muted: #485950;
+      --rule: #C8D0C7;
+      --field-border: #78877E;
+      --dark-green: #0B392C;
+      --green-rule: #6A8F7D;
+      --button-hover: #F0B75F;
+      --sans: "Manrope", Arial, sans-serif;
+      --serif: "Fraunces", Georgia, serif;
+      --radius: 1.375rem;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 8rem; }
+    body {
+      margin: 0;
+      padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
+      background: var(--paper);
+      color: var(--ink);
+      font: 500 1rem/1.65 var(--sans);
+    }
+    h1, h2, h3, p, figure, ol, ul, dl, dd { margin: 0; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.06; }
+    h1 { font-size: clamp(2.55rem, 8.8vw, 4.7rem); letter-spacing: -.059em; }
+    h2 { font-size: clamp(2.3rem, 6vw, 3.65rem); letter-spacing: -.055em; }
+    h3 { font-size: 1.55rem; letter-spacing: -.03em; }
+    a { color: inherit; }
+    button, input, textarea { font: inherit; }
+    :focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+    .dark :focus-visible { outline-color: var(--saffron); }
+    .sr-only, .jump:not(:focus) {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .jump:focus { position: fixed; z-index: 5; inset: .75rem auto auto .75rem; padding: .75rem; background: var(--white); }
+    .shell { width: min(100% - 2rem, 72rem); margin-inline: auto; }
+    .icon {
+      width: 1.25rem;
+      height: 1.25rem;
+      flex: none;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      margin-bottom: .85rem;
+      color: var(--green);
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 1.5rem; height: 1px; background: currentColor; }
+    .dark .eyebrow { color: var(--sage); }
+    .muted { color: var(--muted); }
+    .button {
+      display: inline-flex;
+      min-height: 3rem;
+      align-items: center;
+      justify-content: center;
+      gap: .55rem;
+      padding: .65rem 1rem;
+      border: 1px solid transparent;
+      border-radius: .6rem;
+      background: var(--green);
+      color: var(--white);
+      font-size: .875rem;
+      font-weight: 800;
+      line-height: 1.25;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 170ms, border-color 170ms, transform 170ms;
+    }
+    .button:hover { background: var(--dark-green); }
+    .button:active { transform: translateY(1px); }
+    .button:disabled { cursor: default; background: var(--muted); }
+    .button-accent { background: var(--saffron); color: var(--ink); }
+    .button-accent:hover { background: var(--button-hover); }
+    .button-outline { border-color: var(--green); background: transparent; color: var(--green); }
+    .button-outline:hover { background: var(--sage); }
+    .topbar { position: sticky; top: 0; z-index: 3; background: var(--paper); border-bottom: 1px solid var(--rule); }
+    .topbar-inner { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .2rem .6rem; padding-block: .55rem 0; }
+    .brand {
+      display: inline-flex;
+      width: fit-content;
+      min-height: 2.75rem;
+      align-items: center;
+      gap: .6rem;
+      color: var(--green);
+      font: 600 clamp(1.05rem, 4.3vw, 1.5rem)/1 var(--serif);
+      letter-spacing: -.045em;
+      text-decoration: none;
+    }
+    .brand-mark { display: grid; width: 2.15rem; height: 2.15rem; flex: none; place-items: center; border-radius: .55rem; background: var(--green); color: var(--paper); }
+    .topbar .button { min-height: 2.75rem; padding-inline: .7rem; }
+    .topbar .button .icon { width: 1rem; height: 1rem; }
+    .main-nav { grid-row: 2; grid-column: 1 / -1; display: flex; justify-content: space-between; gap: .3rem; }
+    .main-nav a { display: inline-flex; min-width: 2.75rem; min-height: 2.75rem; align-items: center; justify-content: center; font-size: .875rem; font-weight: 750; text-decoration: none; }
+    .main-nav a:hover { color: var(--green); text-decoration: underline; text-underline-offset: .3em; }
+
+    .hero { display: grid; align-items: center; gap: 2rem; padding-block: clamp(2.6rem, 7.5vw, 6rem) 2.2rem; }
+    .hero h1 { max-width: 12ch; }
+    .hero h1 span { color: var(--green); }
+    .hero-copy > p:not(.eyebrow) { max-width: 33rem; margin-top: 1.05rem; color: var(--muted); font-size: clamp(1rem, 1.6vw, 1.125rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.5rem; }
+    .hero-art { min-width: 0; overflow: hidden; border: 1px solid #BACCC0; border-radius: var(--radius); background: var(--sage); }
+    .hero-art img { display: block; width: 100%; height: auto; }
+    .hero-art figcaption {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: .25rem .65rem;
+      padding: .75rem 1rem;
+      border-top: 1px solid #BACCC0;
+      color: var(--green);
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .045em;
+    }
+    .hero-art figcaption span:first-child { display: inline-flex; align-items: center; gap: .3rem; }
+    .hero-art figcaption .icon { width: .9rem; height: .9rem; }
+    .trust {
+      display: grid;
+      gap: .65rem;
+      padding: .95rem .15rem;
+      border-block: 1px solid var(--rule);
+      list-style: none;
+      color: var(--green);
+      font-size: .875rem;
+      font-weight: 800;
+    }
+    .trust li { display: flex; align-items: center; gap: .6rem; }
+
+    .section { padding-block: clamp(3.4rem, 8vw, 6rem); }
+    .section-head { display: grid; gap: .65rem 2rem; align-items: end; margin-bottom: 1.6rem; }
+    .section-head p:last-child:not(.eyebrow) { max-width: 31ch; }
+    .stock-grid { display: grid; gap: .85rem; }
+    .stock-card {
+      display: flex;
+      min-height: 9.75rem;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: clamp(.9rem, 3vw, 1.55rem);
+      border: 1px solid var(--rule);
+      border-radius: var(--radius);
+      background: var(--white);
+    }
+    .stock-card:first-child, .stock-card:last-child { background: var(--sage); }
+    .stock-card .icon { width: 1.75rem; height: 1.75rem; color: var(--green); }
+    .stock-card h3 { overflow-wrap: anywhere; }
+    .stock-card p { margin-top: .38rem; color: var(--muted); font-size: .875rem; }
+    .order { background: var(--green); color: var(--paper); }
+    .order .section-head p:last-child:not(.eyebrow) { color: var(--sage); }
+    .steps { display: grid; gap: 1.4rem; padding: 0; list-style: none; }
+    .steps li { padding-top: .9rem; border-top: 1px solid var(--green-rule); }
+    .step-number { display: block; margin-bottom: .7rem; color: var(--saffron); font: 500 3.85rem/.9 var(--serif); letter-spacing: -.06em; }
+    .steps p { max-width: 30ch; margin-top: .5rem; color: var(--sage); }
+    .why { display: grid; gap: 1.65rem 3.5rem; }
+    .why-grid { display: grid; gap: .9rem 1.75rem; padding: 0; list-style: none; }
+    .why-grid li { display: grid; grid-template-columns: auto 1fr; gap: .65rem; padding-block: .9rem .35rem; border-top: 1px solid var(--rule); }
+    .why-grid .icon { margin-top: .12rem; color: var(--green); }
+    .why-grid h3 { font-size: 1.25rem; }
+    .why-grid p { margin-top: .35rem; font-size: .9rem; color: var(--muted); }
+    .prescription {
+      display: grid;
+      gap: 1.6rem 3rem;
+      padding: clamp(1.15rem, 5vw, 3.25rem);
+      border: 1px solid #BACCC0;
+      border-radius: var(--radius);
+      background: var(--sage);
+    }
+    .prescription h2 { max-width: 11ch; }
+    .prescription-copy > p:last-child { max-width: 35ch; margin-top: .9rem; }
+    .prescription form { display: grid; gap: .85rem; min-width: 0; }
+    .form-row { display: grid; gap: .85rem; }
+    .field { display: grid; min-width: 0; gap: .25rem; }
+    .field label { font-size: .875rem; font-weight: 800; }
+    .field input, .field textarea {
+      width: 100%;
+      min-width: 0;
+      min-height: 3rem;
+      padding: .65rem .7rem;
+      border: 1px solid var(--field-border);
+      border-radius: .55rem;
+      background: var(--white);
+      color: var(--ink);
+    }
+    .field textarea { min-height: 5rem; resize: vertical; }
+    .field input[type="file"] { padding: .35rem; font-size: .875rem; }
+    ::file-selector-button { min-height: 2.4rem; margin-right: .6rem; padding-inline: .65rem; border: 0; border-radius: .35rem; background: var(--sage); color: var(--green); font: 800 .875rem var(--sans); cursor: pointer; }
+    ::file-selector-button:hover { background: var(--rule); }
+    .field small, .form-help { font-size: .875rem; color: var(--muted); }
+    form > .button { justify-self: start; }
+    .form-status { color: var(--dark-green); font-size: .875rem; font-weight: 800; }
+    .form-status:empty, .contact-status:empty { display: none; }
+
+    .visit-grid { display: grid; gap: .85rem; }
+    .visit-map { min-height: 20rem; border: 1px solid var(--rule); border-radius: var(--radius); overflow: hidden; background: var(--sage); }
+    .visit-map iframe { display: block; width: 100%; height: 100%; min-height: 20rem; border: 0; }
+    .visit-card { padding: clamp(1.15rem, 4vw, 1.9rem); border-radius: var(--radius); background: var(--green); color: var(--paper); }
+    .visit-card dl { margin-block: .85rem 1.1rem; }
+    .visit-card dl > div { display: grid; grid-template-columns: auto 1fr; gap: .65rem; padding-block: .6rem; border-bottom: 1px solid var(--green-rule); }
+    .visit-card dt, .visit-card dd { grid-column: 2; }
+    .visit-card dt { font-size: .875rem; font-weight: 800; }
+    .visit-card dd { margin-top: -.55rem; color: var(--sage); font-size: .9rem; }
+    .visit-card dl .icon { grid-row: 1 / span 2; grid-column: 1; margin-top: .1rem; }
+    .visit-card dd a { display: inline-flex; min-height: 2.75rem; align-items: center; text-underline-offset: .2em; }
+    .contact-status { margin-bottom: .8rem; color: var(--paper); font-size: .875rem; font-weight: 800; }
+    .footer { border-top: 1px solid var(--rule); }
+    .footer .shell { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; align-items: center; justify-content: space-between; padding-block: 1rem; }
+    .footer p { color: var(--muted); font-size: .875rem; }
+    .mobile-actions {
+      position: fixed;
+      z-index: 2;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .65rem;
+      padding: .6rem 1rem calc(.6rem + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--rule);
+      background: var(--paper);
+    }
+    @media (min-width: 35rem) {
+      .stock-grid, .why-grid, .form-row { grid-template-columns: 1fr 1fr; }
+      .trust { grid-template-columns: repeat(3, 1fr); padding-inline: 0; }
+      .trust li { justify-content: center; }
+      .trust li + li { border-left: 1px solid var(--rule); }
+    }
+    @media (min-width: 48rem) {
+      html { scroll-padding-top: 6.5rem; }
+      body { padding-bottom: 0; }
+      .shell { width: min(100% - 4rem, 72rem); }
+      .topbar-inner { grid-template-columns: 1fr auto auto; gap: clamp(1.25rem, 4vw, 3.2rem); padding-block: .9rem; }
+      .main-nav { grid-row: auto; grid-column: auto; gap: clamp(1rem, 2.5vw, 2rem); }
+      .topbar .button { padding-inline: 1rem; }
+      .mobile-actions { display: none; }
+      .hero { grid-template-columns: 1.05fr 1fr; gap: clamp(1.6rem, 4vw, 3.85rem); padding-bottom: 2.8rem; }
+      .hero h1 { font-size: clamp(3.25rem, 5.75vw, 5.15rem); }
+      .section-head { grid-template-columns: 1fr auto; margin-bottom: 2rem; }
+      .stock-grid { grid-template-columns: repeat(12, 1fr); }
+      .stock-card { grid-column: span 4; min-height: 11.5rem; }
+      .stock-card:nth-child(1), .stock-card:nth-child(6) { grid-column: span 5; }
+      .stock-card:nth-child(3), .stock-card:nth-child(4) { grid-column: span 3; }
+      .steps { grid-template-columns: repeat(3, 1fr); }
+      .steps li { padding-top: 1.25rem; }
+      .step-number { margin-bottom: 1rem; }
+      .why { grid-template-columns: 1fr 1.9fr; }
+      .prescription { grid-template-columns: 1fr 1.55fr; }
+      .visit-grid { grid-template-columns: 1.5fr 1fr; }
+    }
+    @media (min-width: 35rem) and (max-width: 47.99rem) {
+      .hero h1 { max-width: 14ch; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+      .entered { animation: arrive 190ms ease-out both; }
+      @keyframes arrive { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .button:active { transform: none; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="jump" href="#main">Skip to content</a>
+  <svg class="sr-only" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <!-- Lucide icons v0.468.0
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+    -->
+    <symbol id="i-baby" viewBox="0 0 24 24">
+  <path d="M9 12h.01" />
+  <path d="M15 12h.01" />
+  <path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" />
+  <path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" />
+    </symbol>
+    <symbol id="i-badge-check" viewBox="0 0 24 24">
+  <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+  <path d="m9 12 2 2 4-4" />
+    </symbol>
+    <symbol id="i-briefcase-medical" viewBox="0 0 24 24">
+  <path d="M12 11v4" />
+  <path d="M14 13h-4" />
+  <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+  <path d="M18 6v14" />
+  <path d="M6 6v14" />
+  <rect width="20" height="14" x="2" y="6" rx="2" />
+    </symbol>
+    <symbol id="i-calendar-check" viewBox="0 0 24 24">
+  <path d="M8 2v4" />
+  <path d="M16 2v4" />
+  <rect width="18" height="18" x="3" y="4" rx="2" />
+  <path d="M3 10h18" />
+  <path d="m9 16 2 2 4-4" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="10" />
+  <polyline points="12 6 12 12 16 14" />
+    </symbol>
+    <symbol id="i-cross" viewBox="0 0 24 24">
+  <path d="M4 9a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h4a1 1 0 0 1 1 1v4a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-4a1 1 0 0 1 1-1h4a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-4a1 1 0 0 1-1-1V4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4a1 1 0 0 1-1 1z" />
+    </symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24">
+  <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" />
+    </symbol>
+    <symbol id="i-hand-heart" viewBox="0 0 24 24">
+  <path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16" />
+  <path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9" />
+  <path d="m2 15 6 6" />
+  <path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z" />
+    </symbol>
+    <symbol id="i-heart-pulse" viewBox="0 0 24 24">
+  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+  <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" />
+    </symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24">
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+    </symbol>
+    <symbol id="i-message-circle" viewBox="0 0 24 24">
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+    </symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24">
+  <path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z" />
+  <path d="m8.5 8.5 7 7" />
+    </symbol>
+    <symbol id="i-shield-check" viewBox="0 0 24 24">
+  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" />
+    </symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24">
+  <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+  <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />
+    </symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24">
+  <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+  <path d="M15 18H9" />
+  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+  <circle cx="17" cy="18" r="2" />
+  <circle cx="7" cy="18" r="2" />
+    </symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></span>
+        Amogha Medicals
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#medicines">Medicines</a>
+        <a href="#services">Services</a>
+        <a href="#why">Why us</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="button" href="#contact" data-action="phone"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call now</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="shell">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-copy">
+          <p class="eyebrow">Shivaji Nagar, Davangere</p>
+          <h1 id="hero-heading">Your neighbourhood <span>pharmacy.</span></h1>
+          <p>Prescription medicines, everyday essentials and a pharmacist you can talk to, right on Budihal Road.</p>
+          <div class="actions">
+            <a class="button button-accent" href="#contact" data-action="whatsapp"><svg class="icon" aria-hidden="true"><use href="#i-message-circle"/></svg>Order on WhatsApp</a>
+            <a class="button button-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Amogha+Medicals%2C+Budihal+Road%2C+Shivaji+Nagar%2C+Davangere%2C+Karnataka+577001"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Get directions</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="app/shop.png" width="1536" height="1024" fetchpriority="high" decoding="async" alt="Amogha Medicals storefront with its bilingual sign and shelves visible from the entrance">
+          <figcaption><span><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Budihal Road, Shivaji Nagar</span><span>Amogha Medicals</span></figcaption>
+        </figure>
+      </section>
+      <ul class="trust" aria-label="Pharmacy services">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-shield-check"/></svg>Genuine medicines</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-badge-check"/></svg>Licensed pharmacist</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg>Home delivery nearby</li>
+      </ul>
+    </div>
+
+    <section class="shell section" id="medicines" aria-labelledby="medicines-heading">
+      <div class="section-head" data-reveal>
+        <h2 id="medicines-heading">What we stock</h2>
+        <p class="muted">Ask us to check availability before you make the trip.</p>
+      </div>
+      <div class="stock-grid" data-reveal>
+        <article class="stock-card"><svg class="icon" aria-hidden="true"><use href="#i-pill"/></svg><div><h3>Prescription medicines</h3><p>Medicines for new prescriptions and regular refills.</p></div></article>
+        <article class="stock-card"><svg class="icon" aria-hidden="true"><use href="#i-heart-pulse"/></svg><div><h3>OTC and wellness</h3><p>Everyday remedies and supplements.</p></div></article>
+        <article class="stock-card"><svg class="icon" aria-hidden="true"><use href="#i-baby"/></svg><div><h3>Baby care</h3><p>Diapers, wipes and baby care essentials.</p></div></article>
+        <article class="stock-card"><svg class="icon" aria-hidden="true"><use href="#i-droplet"/></svg><div><h3>Diabetic care</h3><p>Glucose meters, test strips and lancets.</p></div></article>
+        <article class="stock-card"><svg class="icon" aria-hidden="true"><use href="#i-briefcase-medical"/></svg><div><h3>Surgical and first aid</h3><p>Dressings, bandages and wound care supplies.</p></div></article>
+        <article class="stock-card"><svg class="icon" aria-hidden="true"><use href="#i-hand-heart"/></svg><div><h3>Personal care</h3><p>Skin care, oral care and daily hygiene essentials.</p></div></article>
+      </div>
+    </section>
+
+    <section class="order dark section" id="services" aria-labelledby="services-heading">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <h2 id="services-heading">How ordering works</h2>
+          <p>Check stock on WhatsApp before you leave home.</p>
+        </div>
+        <ol class="steps" data-reveal>
+          <li><span class="step-number" aria-hidden="true">01</span><h3>Send your prescription</h3><p>Send a clear photo or PDF on WhatsApp.</p></li>
+          <li><span class="step-number" aria-hidden="true">02</span><h3>We confirm and pack</h3><p>We’ll confirm what’s in stock and what it costs before packing your order.</p></li>
+          <li><span class="step-number" aria-hidden="true">03</span><h3>Pick up or get it delivered</h3><p>Collect your order at the shop or ask if we deliver to your address.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="shell section why" id="why" aria-labelledby="why-heading">
+      <h2 id="why-heading" data-reveal>Why Amogha</h2>
+      <ul class="why-grid" data-reveal>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-shield-check"/></svg><div><h3>Genuine stock</h3><p>Medicines sourced from authorised suppliers.</p></div></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg><div><h3>Fair prices</h3><p>Ask for the price before you place your order.</p></div></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-calendar-check"/></svg><div><h3>Expiry-checked shelves</h3><p>We check expiry dates as we manage our stock.</p></div></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-message-circle"/></svg><div><h3>Friendly pharmacist advice</h3><p>Ask us about the directions on your prescription.</p></div></li>
+      </ul>
+    </section>
+
+    <section class="shell prescription" id="prescription" aria-labelledby="prescription-heading" data-reveal>
+      <div class="prescription-copy">
+        <h2 id="prescription-heading">Upload a prescription</h2>
+        <p>Fill in your details to start a WhatsApp message. Attach the prescription in the chat before sending.</p>
+      </div>
+      <form id="prescription-form" aria-describedby="file-help">
+        <div class="form-row">
+          <div class="field"><label for="customer-name">Name</label><input id="customer-name" name="name" autocomplete="name" maxlength="80" required></div>
+          <div class="field"><label for="customer-phone">Phone</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" maxlength="25" required></div>
+        </div>
+        <div class="field">
+          <label for="prescription-file">Prescription file</label>
+          <input id="prescription-file" type="file" accept="image/*,.pdf,application/pdf" aria-describedby="file-help" required>
+          <small id="file-help">Photo or PDF. The file stays on your device until you attach it in WhatsApp.</small>
+        </div>
+        <div class="field"><label for="order-note">Note (optional)</label><textarea id="order-note" name="note" rows="2" maxlength="350" placeholder="For example, I’d like to pick up my order."></textarea></div>
+        <button class="button" type="submit" disabled><svg class="icon" aria-hidden="true"><use href="#i-message-circle"/></svg>Continue to WhatsApp</button>
+        <p class="form-status" id="form-status" role="status"></p>
+        <noscript><p class="form-help">Enable JavaScript to prepare a WhatsApp message from this form.</p></noscript>
+      </form>
+    </section>
+
+    <section class="shell section" id="visit" aria-labelledby="visit-heading">
+      <div class="section-head" data-reveal><h2 id="visit-heading">Visit us</h2></div>
+      <div class="visit-grid">
+        <div class="visit-map">
+          <iframe title="Google Maps search for Amogha Medicals on Budihal Road in Davangere" src="https://www.google.com/maps?q=Amogha+Medicals%2C+Budihal+Road%2C+Shivaji+Nagar%2C+Davangere%2C+Karnataka+577001&amp;output=embed" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="visit-card dark" id="contact" tabindex="-1">
+          <h3>Amogha Medicals</h3>
+          <dl>
+            <div><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg><dt>Address</dt><dd>Budihal Road, Shivaji Nagar<br>Davangere, Karnataka 577001</dd></div>
+            <div><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><dt>Opening hours</dt><dd id="shop-hours">[ADD HOURS]</dd></div>
+            <div><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><dt>Phone</dt><dd id="shop-phone">[ADD PHONE]</dd></div>
+            <div><svg class="icon" aria-hidden="true"><use href="#i-message-circle"/></svg><dt>WhatsApp</dt><dd id="shop-whatsapp">[ADD NUMBER]</dd></div>
+          </dl>
+          <p class="contact-status" id="contact-status" role="status"></p>
+          <a class="button button-accent" href="https://www.google.com/maps/dir/?api=1&amp;destination=Amogha+Medicals%2C+Budihal+Road%2C+Shivaji+Nagar%2C+Davangere%2C+Karnataka+577001"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Get directions</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <a class="brand" href="#top">Amogha Medicals</a>
+      <p>Medicines are dispensed only against a valid prescription where required.</p>
+    </div>
+  </footer>
+
+  <nav class="mobile-actions" aria-label="Quick contact">
+    <a class="button" href="#contact" data-action="phone"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+    <a class="button button-accent" href="#contact" data-action="whatsapp"><svg class="icon" aria-hidden="true"><use href="#i-message-circle"/></svg>WhatsApp</a>
+  </nav>
+
+  <script>
+    // Replace the three placeholders below. Use international numbers, including the country code.
+    const shop = {
+      hours: '[ADD HOURS]',
+      phone: '[ADD PHONE]',
+      whatsapp: '[ADD NUMBER]'
+    };
+
+    function internationalDigits(value) {
+      const digits = value.replace(/[\s()+-]/g, '');
+      return /^[1-9]\d{7,14}$/.test(digits) ? digits : '';
+    }
+
+    const phone = internationalDigits(shop.phone);
+    const whatsapp = internationalDigits(shop.whatsapp);
+    const callUrl = phone ? 'tel:+' + phone : '';
+    const chatUrl = whatsapp ? 'https://wa.me/' + whatsapp : '';
+    const contact = document.querySelector('#contact');
+    const contactStatus = document.querySelector('#contact-status');
+
+    function whatsappMessage(message) {
+      return chatUrl + '?text=' + encodeURIComponent(message);
+    }
+
+    document.querySelector('#shop-hours').textContent = shop.hours;
+    for (const [kind, url] of [['phone', callUrl], ['whatsapp', chatUrl]]) {
+      if (url) {
+        const link = document.createElement('a');
+        link.href = url;
+        link.textContent = shop[kind];
+        document.querySelector('#shop-' + kind).replaceChildren(link);
+      }
+
+      for (const link of document.querySelectorAll('[data-action="' + kind + '"]')) {
+        if (url) {
+          link.href = kind === 'phone' ? url :
+            whatsappMessage('Hello Amogha Medicals, I’d like to check if my medicines are available.');
+        } else {
+          link.addEventListener('click', () => {
+            contactStatus.textContent = kind === 'phone' ? 'The shop phone number has yet to be added.' :
+              'The shop WhatsApp number has yet to be added.';
+            contact.focus({ preventScroll: true });
+          });
+        }
+      }
+    }
+
+    if (phone) {
+      const schema = document.querySelector('#pharmacy-schema');
+      schema.textContent = JSON.stringify({ ...JSON.parse(schema.textContent), telephone: '+' + phone });
+    }
+
+    const form = document.querySelector('#prescription-form');
+    const fileInput = document.querySelector('#prescription-file');
+    fileInput.addEventListener('change', () => {
+      const file = fileInput.files[0];
+      const accepted = !file || file.type.startsWith('image/') ||
+        file.type === 'application/pdf' || /\.(pdf|jpe?g|png|webp|heic|heif|gif|bmp|tiff?|avif)$/i.test(file.name);
+      fileInput.setCustomValidity(accepted ? '' : 'Choose a photo or PDF of your prescription.');
+      if (!accepted) fileInput.reportValidity();
+    });
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const status = document.querySelector('#form-status');
+      if (!chatUrl) {
+        status.textContent = 'The shop WhatsApp number has yet to be added.';
+        return;
+      }
+
+      const fields = new FormData(form);
+      const name = fields.get('name').trim();
+      const callback = fields.get('phone').trim();
+      const note = fields.get('note').trim();
+      const callbackDigits = callback.replace(/\D/g, '');
+      if (!name || !/^[+\d\s()-]+$/.test(callback) || callbackDigits.length < 7 || callbackDigits.length > 15) {
+        status.textContent = 'Enter your name and a valid phone number.';
+        form.elements.namedItem(name ? 'phone' : 'name').focus();
+        return;
+      }
+
+      const lines = [
+        'Hello Amogha Medicals, please check the availability of the medicines on my prescription.',
+        'Name: ' + name,
+        'Phone: ' + callback
+      ];
+      if (note) lines.push('Note: ' + note);
+      lines.push('I’ll attach my prescription in this chat.');
+      status.textContent = 'In WhatsApp, attach the prescription before sending your message.';
+      window.location.assign(whatsappMessage(lines.join('\n')));
+    });
+
+    form.querySelector('button[type=submit]').disabled = false;
+
+    if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      const observer = new IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          entry.target.classList.add('entered');
+          observer.unobserve(entry.target);
+        }
+      }, { threshold: 0.12 });
+      document.querySelectorAll('[data-reveal]').forEach((element) => observer.observe(element));
+    }
+  </script>
+</body>
+</html>
